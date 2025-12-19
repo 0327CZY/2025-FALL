@@ -1,0 +1,5 @@
+/home/enovoczy/auto_machine/regex_lab_chenziya24/CMakeFiles/regex_lab_test.dir
+/home/enovoczy/auto_machine/regex_lab_chenziya24/CMakeFiles/regex_lab_std_test.dir
+/home/enovoczy/auto_machine/regex_lab_chenziya24/CMakeFiles/CYK_algorithm.dir
+/home/enovoczy/auto_machine/regex_lab_chenziya24/CMakeFiles/edit_cache.dir
+/home/enovoczy/auto_machine/regex_lab_chenziya24/CMakeFiles/rebuild_cache.dir

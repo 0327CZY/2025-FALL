@@ -1,0 +1,527 @@
+<!DOCTYPE html><html><head>
+      <title>REPORT</title>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      
+      <link rel="stylesheet" href="file:////home/enovoczy/.vscode-server/extensions/gicentre.markdown-preview-enhanced-with-litvis-0.31.0/node_modules/mume-with-litvis/dependencies/katex/katex.min.css">
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <style>
+      /**
+ * prism.js Github theme based on GitHub's theme.
+ * @author Sam Clarke
+ */
+code[class*="language-"],
+pre[class*="language-"] {
+  color: #333;
+  background: none;
+  font-family: Consolas, "Liberation Mono", Menlo, Courier, monospace;
+  text-align: left;
+  white-space: pre;
+  word-spacing: normal;
+  word-break: normal;
+  word-wrap: normal;
+  line-height: 1.4;
+
+  -moz-tab-size: 8;
+  -o-tab-size: 8;
+  tab-size: 8;
+
+  -webkit-hyphens: none;
+  -moz-hyphens: none;
+  -ms-hyphens: none;
+  hyphens: none;
+}
+
+/* Code blocks */
+pre[class*="language-"] {
+  padding: .8em;
+  overflow: auto;
+  /* border: 1px solid #ddd; */
+  border-radius: 3px;
+  /* background: #fff; */
+  background: #f5f5f5;
+}
+
+/* Inline code */
+:not(pre) > code[class*="language-"] {
+  padding: .1em;
+  border-radius: .3em;
+  white-space: normal;
+  background: #f5f5f5;
+}
+
+.token.comment,
+.token.blockquote {
+  color: #969896;
+}
+
+.token.cdata {
+  color: #183691;
+}
+
+.token.doctype,
+.token.punctuation,
+.token.variable,
+.token.macro.property {
+  color: #333;
+}
+
+.token.operator,
+.token.important,
+.token.keyword,
+.token.rule,
+.token.builtin {
+  color: #a71d5d;
+}
+
+.token.string,
+.token.url,
+.token.regex,
+.token.attr-value {
+  color: #183691;
+}
+
+.token.property,
+.token.number,
+.token.boolean,
+.token.entity,
+.token.atrule,
+.token.constant,
+.token.symbol,
+.token.command,
+.token.code {
+  color: #0086b3;
+}
+
+.token.tag,
+.token.selector,
+.token.prolog {
+  color: #63a35c;
+}
+
+.token.function,
+.token.namespace,
+.token.pseudo-element,
+.token.class,
+.token.class-name,
+.token.pseudo-class,
+.token.id,
+.token.url-reference .token.variable,
+.token.attr-name {
+  color: #795da3;
+}
+
+.token.entity {
+  cursor: help;
+}
+
+.token.title,
+.token.title .token.punctuation {
+  font-weight: bold;
+  color: #1d3e81;
+}
+
+.token.list {
+  color: #ed6a43;
+}
+
+.token.inserted {
+  background-color: #eaffea;
+  color: #55a532;
+}
+
+.token.deleted {
+  background-color: #ffecec;
+  color: #bd2c00;
+}
+
+.token.bold {
+  font-weight: bold;
+}
+
+.token.italic {
+  font-style: italic;
+}
+
+
+/* JSON */
+.language-json .token.property {
+  color: #183691;
+}
+
+.language-markup .token.tag .token.punctuation {
+  color: #333;
+}
+
+/* CSS */
+code.language-css,
+.language-css .token.function {
+  color: #0086b3;
+}
+
+/* YAML */
+.language-yaml .token.atrule {
+  color: #63a35c;
+}
+
+code.language-yaml {
+  color: #183691;
+}
+
+/* Ruby */
+.language-ruby .token.function {
+  color: #333;
+}
+
+/* Markdown */
+.language-markdown .token.url {
+  color: #795da3;
+}
+
+/* Makefile */
+.language-makefile .token.symbol {
+  color: #795da3;
+}
+
+.language-makefile .token.variable {
+  color: #183691;
+}
+
+.language-makefile .token.builtin {
+  color: #0086b3;
+}
+
+/* Bash */
+.language-bash .token.keyword {
+  color: #0086b3;
+}
+
+/* highlight */
+pre[data-line] {
+  position: relative;
+  padding: 1em 0 1em 3em;
+}
+pre[data-line] .line-highlight-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: transparent;
+  display: block;
+  width: 100%;
+}
+
+pre[data-line] .line-highlight {
+  position: absolute;
+  left: 0;
+  right: 0;
+  padding: inherit 0;
+  margin-top: 1em;
+  background: hsla(24, 20%, 50%,.08);
+  background: linear-gradient(to right, hsla(24, 20%, 50%,.1) 70%, hsla(24, 20%, 50%,0));
+  pointer-events: none;
+  line-height: inherit;
+  white-space: pre;
+}
+
+pre[data-line] .line-highlight:before, 
+pre[data-line] .line-highlight[data-end]:after {
+  content: attr(data-start);
+  position: absolute;
+  top: .4em;
+  left: .6em;
+  min-width: 1em;
+  padding: 0 .5em;
+  background-color: hsla(24, 20%, 50%,.4);
+  color: hsl(24, 20%, 95%);
+  font: bold 65%/1.5 sans-serif;
+  text-align: center;
+  vertical-align: .3em;
+  border-radius: 999px;
+  text-shadow: none;
+  box-shadow: 0 1px white;
+}
+
+pre[data-line] .line-highlight[data-end]:after {
+  content: attr(data-end);
+  top: auto;
+  bottom: .4em;
+}html body{font-family:"Helvetica Neue",Helvetica,"Segoe UI",Arial,freesans,sans-serif;font-size:16px;line-height:1.6;color:#333;background-color:#fff;overflow:initial;box-sizing:border-box;word-wrap:break-word}html body>:first-child{margin-top:0}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{line-height:1.2;margin-top:1em;margin-bottom:16px;color:#000}html body h1{font-size:2.25em;font-weight:300;padding-bottom:.3em}html body h2{font-size:1.75em;font-weight:400;padding-bottom:.3em}html body h3{font-size:1.5em;font-weight:500}html body h4{font-size:1.25em;font-weight:600}html body h5{font-size:1.1em;font-weight:600}html body h6{font-size:1em;font-weight:600}html body h1,html body h2,html body h3,html body h4,html body h5{font-weight:600}html body h5{font-size:1em}html body h6{color:#5c5c5c}html body strong{color:#000}html body del{color:#5c5c5c}html body a:not([href]){color:inherit;text-decoration:none}html body a{color:#08c;text-decoration:none}html body a:hover{color:#00a3f5;text-decoration:none}html body img{max-width:100%}html body>p{margin-top:0;margin-bottom:16px;word-wrap:break-word}html body>ul,html body>ol{margin-bottom:16px}html body ul,html body ol{padding-left:2em}html body ul.no-list,html body ol.no-list{padding:0;list-style-type:none}html body ul ul,html body ul ol,html body ol ol,html body ol ul{margin-top:0;margin-bottom:0}html body li{margin-bottom:0}html body li.task-list-item{list-style:none}html body li>p{margin-top:0;margin-bottom:0}html body .task-list-item-checkbox{margin:0 .2em .25em -1.8em;vertical-align:middle}html body .task-list-item-checkbox:hover{cursor:pointer}html body blockquote{margin:16px 0;font-size:inherit;padding:0 15px;color:#5c5c5c;background-color:#f0f0f0;border-left:4px solid #d6d6d6}html body blockquote>:first-child{margin-top:0}html body blockquote>:last-child{margin-bottom:0}html body hr{height:4px;margin:32px 0;background-color:#d6d6d6;border:0 none}html body table{margin:10px 0 15px 0;border-collapse:collapse;border-spacing:0;display:block;width:100%;overflow:auto;word-break:normal;word-break:keep-all}html body table th{font-weight:bold;color:#000}html body table td,html body table th{border:1px solid #d6d6d6;padding:6px 13px}html body dl{padding:0}html body dl dt{padding:0;margin-top:16px;font-size:1em;font-style:italic;font-weight:bold}html body dl dd{padding:0 16px;margin-bottom:16px}html body code{font-family:Menlo,Monaco,Consolas,'Courier New',monospace;font-size:.85em !important;color:#000;background-color:#f0f0f0;border-radius:3px;padding:.2em 0}html body code::before,html body code::after{letter-spacing:-0.2em;content:"\00a0"}html body pre>code{padding:0;margin:0;font-size:.85em !important;word-break:normal;white-space:pre;background:transparent;border:0}html body .highlight{margin-bottom:16px}html body .highlight pre,html body pre{padding:1em;overflow:auto;font-size:.85em !important;line-height:1.45;border:#d6d6d6;border-radius:3px}html body .highlight pre{margin-bottom:0;word-break:normal}html body pre code,html body pre tt{display:inline;max-width:initial;padding:0;margin:0;overflow:initial;line-height:inherit;word-wrap:normal;background-color:transparent;border:0}html body pre code:before,html body pre tt:before,html body pre code:after,html body pre tt:after{content:normal}html body p,html body blockquote,html body ul,html body ol,html body dl,html body pre{margin-top:0;margin-bottom:16px}html body kbd{color:#000;border:1px solid #d6d6d6;border-bottom:2px solid #c7c7c7;padding:2px 4px;background-color:#f0f0f0;border-radius:3px}@media print{html body{background-color:#fff}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{color:#000;page-break-after:avoid}html body blockquote{color:#5c5c5c}html body pre{page-break-inside:avoid}html body table{display:table}html body img{display:block;max-width:100%;max-height:100%}html body pre,html body code{word-wrap:break-word;white-space:pre}}.markdown-preview{width:100%;height:100%;box-sizing:border-box}.markdown-preview .pagebreak,.markdown-preview .newpage{page-break-before:always}.markdown-preview pre.line-numbers{position:relative;padding-left:3.8em;counter-reset:linenumber}.markdown-preview pre.line-numbers>code{position:relative}.markdown-preview pre.line-numbers .line-numbers-rows{position:absolute;pointer-events:none;top:1em;font-size:100%;left:0;width:3em;letter-spacing:-1px;border-right:1px solid #999;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}.markdown-preview pre.line-numbers .line-numbers-rows>span{pointer-events:none;display:block;counter-increment:linenumber}.markdown-preview pre.line-numbers .line-numbers-rows>span:before{content:counter(linenumber);color:#999;display:block;padding-right:.8em;text-align:right}.markdown-preview .mathjax-exps .MathJax_Display{text-align:center !important}.markdown-preview:not([for="preview"]) .code-chunk .btn-group{display:none}.markdown-preview:not([for="preview"]) .code-chunk .status{display:none}.markdown-preview:not([for="preview"]) .code-chunk .output-div{margin-bottom:16px}.markdown-preview .md-toc{padding:0}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link p,.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link div{display:inline}.markdown-preview .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}.scrollbar-style::-webkit-scrollbar{width:8px}.scrollbar-style::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}.scrollbar-style::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,0.66);border:4px solid rgba(150,150,150,0.66);background-clip:content-box}html body[for="html-export"]:not([data-presentation-mode]){position:relative;width:100%;height:100%;top:0;left:0;margin:0;padding:0;overflow:auto}html body[for="html-export"]:not([data-presentation-mode]) .markdown-preview{position:relative;top:0}@media screen and (min-width:914px){html body[for="html-export"]:not([data-presentation-mode]) .markdown-preview{padding:2em calc(50% - 457px + 2em)}}@media screen and (max-width:914px){html body[for="html-export"]:not([data-presentation-mode]) .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for="html-export"]:not([data-presentation-mode]) .markdown-preview{font-size:14px !important;padding:1em}}@media print{html body[for="html-export"]:not([data-presentation-mode]) #sidebar-toc-btn{display:none}}html body[for="html-export"]:not([data-presentation-mode]) #sidebar-toc-btn{position:fixed;bottom:8px;left:8px;font-size:28px;cursor:pointer;color:inherit;z-index:99;width:32px;text-align:center;opacity:.4}html body[for="html-export"]:not([data-presentation-mode])[html-show-sidebar-toc] #sidebar-toc-btn{opacity:1}html body[for="html-export"]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc{position:fixed;top:0;left:0;width:300px;height:100%;padding:32px 0 48px 0;font-size:14px;box-shadow:0 0 4px rgba(150,150,150,0.33);box-sizing:border-box;overflow:auto;background-color:inherit}html body[for="html-export"]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar{width:8px}html body[for="html-export"]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}html body[for="html-export"]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,0.66);border:4px solid rgba(150,150,150,0.66);background-clip:content-box}html body[for="html-export"]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc a{text-decoration:none}html body[for="html-export"]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc{padding:0 16px}html body[for="html-export"]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}html body[for="html-export"]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link p,html body[for="html-export"]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link div{display:inline}html body[for="html-export"]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}html body[for="html-export"]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{left:300px;width:calc(100% -  300px);padding:2em calc(50% - 457px -  300px/2);margin:0;box-sizing:border-box}@media screen and (max-width:1274px){html body[for="html-export"]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for="html-export"]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{width:100%}}html body[for="html-export"]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .markdown-preview{left:50%;transform:translateX(-50%)}html body[for="html-export"]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .md-sidebar-toc{display:none}
+/* Please visit the URL below for more information: */
+/*   https://shd101wyy.github.io/markdown-preview-enhanced/#/customize-css */
+
+      </style>
+    </head>
+    <body for="html-export">
+      <div class="mume markdown-preview  ">
+      <h1 class="mume-header" id="lab2-coroutinelab-%E5%AE%9E%E9%AA%8C%E6%8A%A5%E5%91%8A">LAB2-coroutinelab &#x5B9E;&#x9A8C;&#x62A5;&#x544A;</h1>
+
+<h2 class="mume-header" id="%E5%AE%9E%E9%AA%8C%E7%8E%AF%E5%A2%83">&#x5B9E;&#x9A8C;&#x73AF;&#x5883;</h2>
+
+<ul>
+<li>WSL-Ubuntu 20.04</li>
+<li>C++17&#x53CA;&#x5BF9;&#x5E94;&#x73AF;&#x5883;</li>
+<li>Makefile</li>
+</ul>
+<h2 class="mume-header" id="%E5%AE%9E%E9%AA%8C%E5%86%85%E5%AE%B9">&#x5B9E;&#x9A8C;&#x5185;&#x5BB9;</h2>
+
+<ul>
+<li>&#x5B9E;&#x73B0;&#x534F;&#x7A0B;&#x5E93;&#xFF0C;&#x652F;&#x6301;&#x4EE5;&#x4E0B;&#x529F;&#x80FD;&#xFF1A;
+<ul>
+<li>&#x521B;&#x5EFA;&#x534F;&#x7A0B;</li>
+<li>&#x5207;&#x6362;&#x534F;&#x7A0B;</li>
+<li>&#x6062;&#x590D;&#x534F;&#x7A0B;</li>
+<li>&#x6682;&#x505C;&#x534F;&#x7A0B;</li>
+<li>&#x534F;&#x7A0B;&#x8C03;&#x5EA6;</li>
+</ul>
+</li>
+<li>&#x5B9E;&#x73B0;&#x4E00;&#x4E2A;&#x7B80;&#x5355;&#x7684;&#x534F;&#x7A0B;&#x8C03;&#x5EA6;&#x5668;&#xFF0C;&#x652F;&#x6301;&#x4EE5;&#x4E0B;&#x529F;&#x80FD;&#xFF1A;
+<ul>
+<li>&#x6302;&#x8D77;&#x548C;&#x6062;&#x590D;&#x534F;&#x7A0B;</li>
+</ul>
+</li>
+<li>&#x901A;&#x8FC7;&#x534F;&#x7A0B;&#x8C03;&#x5EA6;&#xFF0C;&#x4F18;&#x5316;&#x7A0B;&#x5E8F;&#x7684;&#x8FD0;&#x884C;&#x6548;&#x7387;</li>
+</ul>
+<h2 class="mume-header" id="%E5%AE%9E%E9%AA%8C%E8%BF%87%E7%A8%8B">&#x5B9E;&#x9A8C;&#x8FC7;&#x7A0B;</h2>
+
+<h3 class="mume-header" id="task-1">Task 1</h3>
+
+<ul>
+<li><code>coroutine_pool::serial_execute_all</code> &#x7684;&#x5B9E;&#x73B0;&#xFF0C;&#x4EE5;&#x53CA;<code>Context.S</code>&#x7684;&#x5B8C;&#x5584;&#x3002;
+<ul>
+<li>&#x5728;<code>coroutine_pool::serial_execute_all</code>&#x4E2D;&#xFF0C;&#x6211;&#x4EEC;&#x904D;&#x5386;&#x6240;&#x6709;&#x7684;&#x534F;&#x7A0B;&#xFF0C;&#x5E76;&#x8C03;&#x7528;<code>coroutine::resume</code>&#x51FD;&#x6570;&#x6765;&#x6267;&#x884C;&#x534F;&#x7A0B;&#x3002;&#x540C;&#x65F6;&#x7EF4;&#x62A4;&#x4E00;&#x4E2A;&#x53D8;&#x91CF;<code>all_finished</code>&#x6765;&#x68C0;&#x67E5;&#x662F;&#x5426;&#x6240;&#x6709;&#x534F;&#x7A0B;&#x90FD;&#x6267;&#x884C;&#x5B8C;&#x6BD5;&#x3002;&#x5982;&#x679C;&#x6240;&#x6709;&#x534F;&#x7A0B;&#x90FD;&#x6267;&#x884C;&#x5B8C;&#x6BD5;&#xFF0C;&#x5219;&#x8FD4;&#x56DE;&#x3002;</li>
+<li>&#x5728;<code>Context.S</code>&#x4E2D;&#xFF0C;&#x6211;&#x4EEC;&#x8981;&#x5B8C;&#x6210;<code>coroutine_swiitch</code>&#x51FD;&#x6570;&#x7684;&#x5B9E;&#x73B0;&#x3002;&#x8BE5;&#x51FD;&#x6570;&#x7528;&#x4E8E;&#x5207;&#x6362;&#x534F;&#x7A0B;&#x3002;<code>coroutine_switch</code>&#x51FD;&#x6570;&#x63A5;&#x53D7;&#x4E24;&#x4E2A;&#x53C2;&#x6570;&#xFF1A;<code>save</code>&#x548C;<code>restore</code>&#x3002;&#x524D;&#x8005;&#x662F;&#x8981;&#x5B58;&#x50A8;&#x7684;&#x4E0A;&#x4E0B;&#x6587;&#xFF0C;&#x540E;&#x8005;&#x662F;&#x8981;&#x6062;&#x590D;&#x7684;&#x4E0A;&#x4E0B;&#x6587;&#x3002;&#x6211;&#x4EEC;&#x9996;&#x5148;&#x628A;&#x5F53;&#x524D;&#x72B6;&#x6001;&#x7684;&#x76F8;&#x5173;&#x5BC4;&#x5B58;&#x5668;&#x79FB;&#x52A8;&#x5230;%rdi(&#x5B58;&#x50A8;&#x7B2C;&#x4E00;&#x4E2A;&#x53C2;&#x6570;save)&#x7684;&#x4E0A;&#x4E0B;&#x6587;&#x4E2D;&#xFF0C;&#x7136;&#x540E;&#x4ECE;%rsp(&#x5B58;&#x50A8;&#x7B2C;&#x4E8C;&#x4E2A;&#x53C2;&#x6570;restore)&#x7684;&#x4E0A;&#x4E0B;&#x6587;&#x4E2D;&#x6062;&#x590D;&#x72B6;&#x6001;&#x3002;</li>
+</ul>
+</li>
+<li>&#x5B9E;&#x73B0;<code>yield</code>&#x4E0E;<code>resume</code>&#x51FD;&#x6570;&#x5E76;&#x5B8C;&#x5584;<code>coroutine_pool::serial_execute_all</code>.<br>
+-<code>yield</code>&#x51FD;&#x6570;&#x7684;&#x529F;&#x80FD;&#x662F;&#x6302;&#x8D77;&#x4E00;&#x4E2A;&#x534F;&#x7A0B;&#xFF0C;&#x5E76;&#x5207;&#x6362;&#x5230;&#x8C03;&#x5EA6;&#x5668;&#x7684;&#x4E0A;&#x4E0B;&#x6587;&#x3002;&#x56E0;&#x6B64;&#xFF0C;&#x6211;&#x4EEC;&#x9700;&#x8981;&#x5728;<code>yield</code>&#x51FD;&#x6570;&#x4E2D;&#x8C03;&#x7528;<code>coroutine_switch</code>&#x51FD;&#x6570;&#x6765;&#x8FDB;&#x884C;&#x534F;&#x7A0B;&#x5207;&#x6362;&#x3002;&#x6211;&#x4EEC;&#x9700;&#x8981;&#x628A;&#x5F53;&#x524D;&#x534F;&#x7A0B;&#x7684;&#x4E0A;&#x4E0B;&#x6587;&#x5B58;&#x50A8;&#x8D77;&#x6765;&#xFF0C;&#x7136;&#x540E;&#x5207;&#x6362;&#x5230;&#x8C03;&#x5EA6;&#x5668;&#x7684;&#x4E0A;&#x4E0B;&#x6587;&#x3002;&#x800C;<code>resume</code>&#x51FD;&#x6570;&#x6B63;&#x597D;&#x76F8;&#x53CD;&#x3002;
+<ul>
+<li>&#x5728;<code>coroutine_pool::serial_execute_all</code>&#x4E2D;&#xFF0C;&#x6211;&#x4EEC;&#x6DFB;&#x52A0;&#x4E86;&#x5BF9;<code>yield</code>&#x51FD;&#x6570;&#x7684;&#x54CD;&#x5E94;&#x3002;&#x6211;&#x4EEC;&#x8C03;&#x7528;&#x534F;&#x7A0B;&#x7684;<code>resume</code>&#x51FD;&#x6570;&#x6765;&#x6062;&#x590D;&#x534F;&#x7A0B;&#x7684;&#x6267;&#x884C;&#xFF0C;&#x540C;&#x65F6;&#x68C0;&#x67E5;&#x662F;&#x5426;&#x6240;&#x6709;&#x534F;&#x7A0B;&#x90FD;&#x6267;&#x884C;&#x5B8C;&#x6BD5;&#x3002;</li>
+</ul>
+</li>
+<li>&#x6DFB;&#x52A0;&#x4EE3;&#x7801;&#x5982;&#x4E0B;&#xFF1A;</li>
+</ul>
+<pre data-role="codeBlock" data-info="bash" class="language-bash"><span class="token comment"># context.s: coroutine_switch</span>
+<span class="token comment"># &#x4FDD;&#x5B58; callee-saved &#x5BC4;&#x5B58;&#x5668;&#x5230; %rdi &#x6307;&#x5411;&#x7684;&#x4E0A;&#x4E0B;&#x6587;</span>
+    movq %rdx, <span class="token number">24</span><span class="token punctuation">(</span>%rdi<span class="token punctuation">)</span>
+    movq %R8 , <span class="token number">32</span><span class="token punctuation">(</span>%rdi<span class="token punctuation">)</span>
+    movq %r9 , <span class="token number">40</span><span class="token punctuation">(</span>%rdi<span class="token punctuation">)</span>
+    movq %R10, <span class="token number">48</span><span class="token punctuation">(</span>%rdi<span class="token punctuation">)</span>
+    movq %R11, <span class="token number">56</span><span class="token punctuation">(</span>%rdi<span class="token punctuation">)</span>
+    movq %rsp, <span class="token number">64</span><span class="token punctuation">(</span>%rdi<span class="token punctuation">)</span>
+    movq %rbx, <span class="token number">72</span><span class="token punctuation">(</span>%rdi<span class="token punctuation">)</span>
+    movq %rbp, <span class="token number">80</span><span class="token punctuation">(</span>%rdi<span class="token punctuation">)</span>
+    movq %r12, <span class="token number">88</span><span class="token punctuation">(</span>%rdi<span class="token punctuation">)</span>
+    <span class="token comment"># &#x4EE5;&#x4E0B;&#x4EE5;&#x6B64;&#x7C7B;&#x63A8;&#x76F4;&#x5230; %r15&#xFF0C;&#x5728;context.s&#x4E2D;</span>
+    <span class="token comment"># &#x4FDD;&#x5B58;&#x7684;&#x4E0A;&#x4E0B;&#x6587;&#x4E2D; rip &#x6307;&#x5411; ret &#x6307;&#x4EE4;&#x7684;&#x5730;&#x5740;&#xFF08;.coroutine_ret&#xFF09;</span>
+    leaq .coroutine_ret<span class="token punctuation">(</span>%rip<span class="token punctuation">)</span>, %rax
+    movq %rax, <span class="token number">120</span><span class="token punctuation">(</span>%rdi<span class="token punctuation">)</span>
+    <span class="token comment"># &#x4ECE; %rsi &#x6307;&#x5411;&#x7684;&#x4E0A;&#x4E0B;&#x6587;&#x6062;&#x590D; callee-saved &#x5BC4;&#x5B58;&#x5668;</span>
+    movq <span class="token number">24</span><span class="token punctuation">(</span>%rsi<span class="token punctuation">)</span>, %rdx
+    movq <span class="token number">32</span><span class="token punctuation">(</span>%rsi<span class="token punctuation">)</span>, %R8 
+    movq <span class="token number">40</span><span class="token punctuation">(</span>%rsi<span class="token punctuation">)</span>, %r9 
+    movq <span class="token number">48</span><span class="token punctuation">(</span>%rsi<span class="token punctuation">)</span>, %R10
+    movq <span class="token number">56</span><span class="token punctuation">(</span>%rsi<span class="token punctuation">)</span>, %R11
+    movq <span class="token number">64</span><span class="token punctuation">(</span>%rsi<span class="token punctuation">)</span>, %rsp
+    movq <span class="token number">72</span><span class="token punctuation">(</span>%rsi<span class="token punctuation">)</span>, %rbx
+    <span class="token comment"># &#x2026;&#x2026;&#x2026;&#x2026;&#x2026;&#x2026;</span>
+    <span class="token comment"># &#x4EE5;&#x4E0B;&#x7C7B;&#x4F3C;&#xFF0C;&#x4E3A;&#x7BC7;&#x5E45;&#x8003;&#x8651;&#xFF0C;&#x7701;&#x7565;</span>
+    <span class="token comment"># &#x6700;&#x540E; jmpq &#x5230;&#x4E0A;&#x4E0B;&#x6587;&#x4FDD;&#x5B58;&#x7684; rip</span>
+    jmpq *120<span class="token punctuation">(</span>%rsi<span class="token punctuation">)</span>
+</pre><pre data-role="codeBlock" data-info="cpp" class="language-cpp"><span class="token comment">//context.h</span>
+<span class="token keyword keyword-bool">bool</span> all_finished <span class="token operator">=</span> <span class="token boolean">false</span><span class="token punctuation">;</span><span class="token comment">//&#x6807;&#x8BB0;&#x6240;&#x6709;&#x534F;&#x7A0B;&#x662F;&#x5426;&#x90FD;&#x6267;&#x884C;&#x5B8C;&#x6BD5;</span>
+    <span class="token keyword keyword-while">while</span><span class="token punctuation">(</span><span class="token operator">!</span>all_finished<span class="token punctuation">)</span> <span class="token punctuation">{</span><span class="token comment">//&#x5F53;&#x6240;&#x6709;&#x534F;&#x7A0B;&#x90FD;&#x6267;&#x884C;&#x5B8C;&#x6BD5;&#x540E;&#xFF0C;&#x9000;&#x51FA;&#x5FAA;&#x73AF;</span>
+      all_finished <span class="token operator">=</span> <span class="token boolean">true</span><span class="token punctuation">;</span>
+      <span class="token keyword keyword-for">for</span><span class="token punctuation">(</span>size_t i <span class="token operator">=</span> <span class="token number">0</span> <span class="token punctuation">;</span> i <span class="token operator">&lt;</span> coroutines<span class="token punctuation">.</span><span class="token function">size</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span> i<span class="token operator">++</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+        <span class="token keyword keyword-const">const</span> <span class="token keyword keyword-auto">auto</span><span class="token operator">&amp;</span> p <span class="token operator">=</span> coroutines<span class="token punctuation">[</span>i<span class="token punctuation">]</span><span class="token punctuation">;</span><span class="token comment">//&#x4ECE;coroutines&#x4E2D;&#x53D6;&#x51FA;&#x4E00;&#x4E2A;&#x534F;&#x7A0B;</span>
+        <span class="token keyword keyword-if">if</span><span class="token punctuation">(</span>p<span class="token operator">-&gt;</span>finished <span class="token operator">==</span> <span class="token boolean">false</span><span class="token punctuation">)</span><span class="token punctuation">{</span>
+          all_finished <span class="token operator">=</span> <span class="token boolean">false</span><span class="token punctuation">;</span> <span class="token comment">//&#x5982;&#x679C;&#x8BE5;&#x534F;&#x7A0B;&#x6CA1;&#x6709;&#x6267;&#x884C;&#x5B8C;&#x6BD5;&#xFF0C;</span>
+                                <span class="token comment">//&#x5219;&#x5C06;all_finished&#x8BBE;&#x7F6E;&#x4E3A;false</span>
+          g_pool<span class="token operator">-&gt;</span>context_id <span class="token operator">=</span> i<span class="token punctuation">;</span><span class="token comment">//&#x5C06;&#x5F53;&#x524D;&#x534F;&#x7A0B;&#x7684;id&#x8BBE;&#x7F6E;&#x4E3A;context_id</span>
+          <span class="token keyword keyword-if">if</span><span class="token punctuation">(</span><span class="token operator">!</span>p<span class="token operator">-&gt;</span>ready<span class="token punctuation">)</span><span class="token punctuation">{</span>
+            <span class="token comment">// &#x68C0;&#x67E5; ready_func</span>
+            <span class="token keyword keyword-if">if</span><span class="token punctuation">(</span>p<span class="token operator">-&gt;</span>ready_func <span class="token operator">&amp;&amp;</span> p<span class="token operator">-&gt;</span><span class="token function">ready_func</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">{</span>
+            <span class="token comment">//&#x5982;&#x679C;ready_func&#x5B58;&#x5728;&#x4E14;&#x8FD4;&#x56DE;true&#xFF0C;&#x5219;&#x5C06;ready&#x8BBE;&#x7F6E;&#x4E3A;true</span>
+              p<span class="token operator">-&gt;</span>ready <span class="token operator">=</span> <span class="token boolean">true</span><span class="token punctuation">;</span>
+            <span class="token punctuation">}</span> <span class="token keyword keyword-else">else</span> <span class="token punctuation">{</span>
+              <span class="token keyword keyword-continue">continue</span><span class="token punctuation">;</span>
+            <span class="token punctuation">}</span>                       
+          <span class="token punctuation">}</span>
+          p<span class="token operator">-&gt;</span><span class="token function">resume</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span><span class="token comment">//&#x6267;&#x884C;&#x8BE5;&#x534F;&#x7A0B;&#xFF0C;&#x5728;p-&gt;ready = true&#x7684;&#x60C5;&#x51B5;&#x4E0B;.</span>
+        <span class="token punctuation">}</span>
+      <span class="token punctuation">}</span>
+    <span class="token punctuation">}</span>
+</pre><pre data-role="codeBlock" data-info="cpp" class="language-cpp"><span class="token comment">//common.h yield()</span>
+<span class="token keyword keyword-void">void</span> <span class="token function">yield</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+  <span class="token keyword keyword-if">if</span> <span class="token punctuation">(</span><span class="token operator">!</span>g_pool<span class="token operator">-&gt;</span>is_parallel<span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    <span class="token comment">//printf(&quot;yielding...\n&quot;);</span>
+    <span class="token comment">// &#x4ECE; g_pool &#x4E2D;&#x83B7;&#x53D6;&#x5F53;&#x524D;&#x534F;&#x7A0B;&#x72B6;&#x6001;</span>
+    <span class="token keyword keyword-auto">auto</span> context <span class="token operator">=</span> g_pool<span class="token operator">-&gt;</span>coroutines<span class="token punctuation">[</span>g_pool<span class="token operator">-&gt;</span>context_id<span class="token punctuation">]</span><span class="token punctuation">;</span>
+    <span class="token comment">// &#x8C03;&#x7528; coroutine_switch &#x5207;&#x6362;&#x5230; coroutine_pool &#x4E0A;&#x4E0B;&#x6587;</span>
+    <span class="token function">coroutine_switch</span><span class="token punctuation">(</span>context<span class="token operator">-&gt;</span>callee_registers<span class="token punctuation">,</span>context<span class="token operator">-&gt;</span>caller_registers<span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token comment">//callee&#x5B58;&#x50A8;&#x534F;&#x7A0B;&#x5BC4;&#x5B58;&#x5668;&#x72B6;&#x6001;&#xFF0C;&#x4FDD;&#x5B58;&#xFF1B;</span>
+    <span class="token comment">//caller&#x5B58;&#x50A8;&#x534F;&#x7A0B;&#x8C03;&#x5EA6;&#x5668;&#x72B6;&#x6001;&#xFF0C;&#x6062;&#x590D;&#x3002;</span>
+    
+  <span class="token punctuation">}</span>
+<span class="token punctuation">}</span>
+</pre><p>&#x6CE8;&#x610F;&#xFF0C;&#x6B64;&#x5904;&#x7684;<code>serial_execute_all</code>&#x662F;&#x5DF2;&#x7ECF;&#x80FD;&#x591F;&#x5B9E;&#x73B0;<code>sleep</code>&#x529F;&#x80FD;&#x7684;&#x5B8C;&#x5584;&#x7248;&#x672C;&#x3002;</p>
+<ul>
+<li>&#x989D;&#x5916;&#x8981;&#x6C42;
+<ul>
+<li>&#x7ED8;&#x5236;&#x534F;&#x7A0B;&#x5207;&#x6362;&#x65F6;&#x6808;&#x7684;&#x53D8;&#x6362;&#x8FC7;&#x7A0B;
+<ul>
+<li>&#x4EE5;<code>sample.cpp</code>&#x4E3A;&#x4F8B;&#xFF0C;&#x5982;&#x56FE;<code>Graph0</code>&#x6240;&#x793A;&#xFF0C;&#x5728;&#x5185;&#x5B58;&#x4E2D;&#xFF0C; <code>sample.cpp</code> &#x4E2D;&#x7684; <code>main()</code> &#x51FD;&#x6570;&#x5B9A;&#x4E49;&#x7684;&#x5C40;&#x90E8;&#x53D8;&#x91CF; <code>coroutine_pool pool</code>&#x5206;&#x914D;&#x5728;&#x6808;&#x4E0A;&#xFF0C;&#x5176;&#x6570;&#x636E;&#x6210;&#x5458; <code>std::vector&lt;basic_context *&gt; coroutines</code> &#x4E2D;&#x7684;&#x6307;&#x9488;&#x5219;&#x6307;&#x5411;&#x4F4D;&#x4E8E;&#x7CFB;&#x7EDF;&#x5806;&#x7A7A;&#x95F4;&#x7684;&#x4E24;&#x4E2A; <code>coroutine_context</code>(&#x5B9E;&#x9645;&#x662F;&#x591A;&#x4E2A;&#xFF0C;&#x8FD9;&#x91CC;&#x4EC5;&#x753B;&#x51FA;&#x4E24;&#x4E2A;)&#x3002;</li>
+<li>&#x5F53;&#x4E00;&#x4E2A;&#x534F;&#x7A0B;&#x521D;&#x59CB;&#x5316;&#x5B8C;&#x6210;&#x65F6;&#xFF0C;&#x5176;&#x6570;&#x636E;&#x6210;&#x5458; <code>callee_registers</code> &#x7684; <code>rip</code> &#x6307;&#x5411; <code>coroutine_entry</code> &#x7684;&#x5730;&#x5740;&#xFF0C; <code>rsp</code> &#x6307;&#x5411;&#x8BE5;&#x534F;&#x7A0B;&#x7684;&#x201C;&#x6808;&#x201D;&#x7684;&#x6700;&#x9AD8;&#x5730;&#x5740;&#xFF0C;&#x5E76;&#x4E14;&#x5BF9;&#x9F50;&#x5230;16&#x5B57;&#x8282;&#x3002;</li>
+<li>&#x6B64;&#x5904;&#x7EA2;&#x8272;&#x7BAD;&#x5934;&#x8868;&#x793A;&#x7CFB;&#x7EDF;&#x5BC4;&#x5B58;&#x5668;&#xFF0C;&#x9ED1;&#x8272;&#x8868;&#x793A;&#x534F;&#x7A0B;&#x4E2D;&#x5B9A;&#x4E49;&#x7684;&#x5BC4;&#x5B58;&#x5668;&#x3002;<br>
+<img src="Graph0.jpg" alt="Image 2" style="width: 60%; margin: 5px;"></li>
+<li>&#x5F53;&#x8C03;&#x5EA6;&#x5668;&#x9996;&#x6B21; <code>resume</code>&#x534F;&#x7A0B;0&#x65F6;&#xFF0C; &#x7CFB;&#x7EDF;&#x7684;&#x5BC4;&#x5B58;&#x5668;&#x88AB;&#x4FDD;&#x5B58;&#x5230;&#x534F;&#x7A0B;0&#x7684;<code>caller_registers</code> &#xFF0C;&#x800C;&#x534F;&#x7A0B;0&#x7684;<code>callee_registers</code>&#x5219;&#x88AB;&#x8D4B;&#x503C;&#x7ED9;&#x7CFB;&#x7EDF;&#x7684;&#x5BC4;&#x5B58;&#x5668;&#xFF0C;&#x6B64;&#x65F6;&#x5185;&#x5B58;&#x72B6;&#x6001;&#x5982;&#x56FE;<code>Graph1</code>&#x6240;&#x793A;&#x3002;(&#x7CFB;&#x7EDF;&#x5BC4;&#x5B58;&#x5668;&#x4E3A;&#x7EA2;&#x8272;&#x7BAD;&#x5934;)</li>
+<li>&#x968F;&#x540E;&#xFF0C;&#x968F;&#x7740;&#x534F;&#x7A0B;0&#x5F00;&#x59CB;&#x6267;&#x884C;&#xFF0C;&#x7CFB;&#x7EDF;&#x7684;<code>rsp``rip</code>&#x53D1;&#x751F;&#x53D8;&#x5316;&#xFF0C;&#x5982;&#x56FE;<code>Graph2</code>&#x6240;&#x793A;&#xFF0C;&#x7CFB;&#x7EDF;&#x4E2D;&#x7684;<code>rip</code>&#x6307;&#x5411;&#x534F;&#x7A0B;0&#x4E2D;<code>f</code>&#x7684;&#x5BF9;&#x5E94;&#x6307;&#x4EE4;&#xFF0C;<code>rsp</code>&#x5219;&#x6307;&#x5411;&#x534F;&#x7A0B;0&#x4E2D;<code>stack</code>&#x5BF9;&#x5E94;&#x5730;&#x65B9;&#x3002;(&#x7CFB;&#x7EDF;&#x5BC4;&#x5B58;&#x5668;&#x4E3A;&#x84DD;&#x8272;&#x7BAD;&#x5934;)</li>
+</ul>
+</li>
+</ul>
+  <div style="display: flex; justify-content: space-around; align-items: flex-start;">
+  <img src="Graph1.jpg" alt="Image 1" style="width: 45%; margin: 0 10px;">
+  <img src="Graph2.jpg" alt="Image 2" style="width: 45%; margin: 0 10px;">
+  </div>
+      - &#x6B64;&#x540E;&#xFF0C;&#x534F;&#x7A0B;0`yield`&#x88AB;&#x6302;&#x8D77;&#xFF0C;&#x8C03;&#x7528;`coroutine_switch`&#x4FDD;&#x5B58;&#x4E0A;&#x4E0B;&#x6587;&#x5E76;&#x5207;&#x6362;&#x56DE;&#x8C03;&#x5EA6;&#x5668;&#x7684;&#x4E0A;&#x4E0B;&#x6587;&#x3002;`coroutine_switch` &#x540E;&#x5185;&#x5B58;&#x60C5;&#x51B5;&#x5982;&#x56FE;`Graph2`&#x6240;&#x793A;&#xFF0C;&#x7CFB;&#x7EDF;&#x4E2D;&#x7684; `rsp`&#x548C;`rip`&#x6062;&#x590D;&#x5230;&#x534F;&#x7A0B;0&#x88AB;`resume`&#x524D;&#x7684;&#x72B6;&#x6001;&#x3002;
+  - &#x534F;&#x7A0B;&#x662F;&#x5982;&#x4F55;&#x5F00;&#x59CB;&#x6267;&#x884C;&#x7684;&#xFF1F;
+      - `coroutine_entry`&#x662F;&#x534F;&#x7A0B;&#x7684;&#x5165;&#x53E3;&#x51FD;&#x6570;&#xFF0C;1.&#x6062;&#x590D;&#x53C2;&#x6570;&#xFF1A;&#x5C06;R13(&#x534F;&#x7A0B;&#x4E0A;&#x4E0B;&#x6587;&#x6307;&#x9488;)&#x79FB;&#x52A8;&#x5230; RDI (&#x7B2C;&#x4E00;&#x4E2A;&#x51FD;&#x6570;&#x53C2;&#x6570;)2. &#x8C03;&#x7528; coroutine_main&#xFF1A;&#x8DF3;&#x8F6C;&#x5230;coroutine_main &#x7684;&#x5730;&#x5740;(R12)&#x6267;&#x884C;&#x3002;
+      - `coroutine_main`&#x662F;&#x534F;&#x7A0B;&#x7684;&#x4E3B;&#x51FD;&#x6570;&#xFF0C;&#x5B83;&#x6267;&#x884C;&#x4E86;&#x5B9A;&#x4E49;&#x7684;&#x534F;&#x7A0B;&#x7684;`run`&#x51FD;&#x6570;&#xFF0C;&#x5E76;&#x5728;&#x534F;&#x7A0B;&#x7ED3;&#x675F;&#x65F6;&#x5C06;`finished`&#x53D8;&#x91CF;&#x7F6E;&#x4E3A;true&#x3002;&#x540C;&#x65F6;&#xFF0C;&#x5728;&#x6807;&#x8BB0;&#x7ED3;&#x675F;&#x540E;&#xFF0C;&#x5B83;&#x628A;&#x63A7;&#x5236;&#x6743;&#x8FD8;&#x7ED9;&#x5199;&#x6210;&#x8C03;&#x5EA6;&#x5668;&#xFF0C;&#x5E76;&#x4E14;&#x8BBE;&#x8BA1;`assert(false)`&#x6765;&#x6355;&#x83B7;&#x5F02;&#x5E38;&#x3002;
+  - &#x534F;&#x7A0B;&#x7684;&#x521D;&#x59CB;&#x72B6;&#x6001;
+      - &#x6808;&#x72B6;&#x6001;&#xFF1A;&#x5728;`basic_context`&#x7684;&#x6784;&#x9020;&#x51FD;&#x6570;&#x4E2D;&#xFF0C;&#x4E3A;&#x534F;&#x7A0B;&#x5206;&#x914D;&#x4E86;&#x4E00;&#x4E2A;&#x5927;&#x5C0F;&#x4E3A;stack_size&#x7684;&#x6808;&#x7A7A;&#x95F4;&#xFF0C;&#x540C;&#x65F6;&#xFF0C;&#x901A;&#x8FC7;`rsp = rsp - (rsp &amp; 0xF);`&#xFF0C;&#x5C06;&#x6808;&#x6307;&#x9488;&#x5BF9;&#x9F50;&#x5230;16&#x5B57;&#x8282;&#x8FB9;&#x754C;&#x3002;(&#x786E;&#x4FDD;&#x4E8C;&#x8FDB;&#x5236;&#x540E;&#x56DB;&#x4F4D;&#x4E3A;0000).
+      - &#x5BC4;&#x5B58;&#x5668;&#x72B6;&#x6001;&#xFF1A;&#x5728;`basic_context`&#x7684;&#x6784;&#x9020;&#x51FD;&#x6570;&#x4E2D;&#xFF0C;&#x8BBE;&#x7F6E;RSP&#x4E3A;&#x6808;&#x9876;&#x5730;&#x5740;&#xFF0C;RIP&#x4E3A;&#x534F;&#x7A0B;&#x5165;&#x53E3;&#x5730;&#x5740;&#xFF0C;R12&#x4E3A;&#x534F;&#x7A0B;&#x4E3B;&#x51FD;&#x6570;&#x7684;&#x5730;&#x5740;&#xFF0C;R13&#x5B58;&#x50A8;&#x4E86;&#x4E00;&#x4E2A;this&#x6307;&#x9488;&#xFF0C;&#x5B58;&#x50A8;&#x534F;&#x7A0B;&#x81EA;&#x8EAB;&#x7684;&#x5730;&#x5740;&#xFF0C;&#x5E76;&#x5728;`couroutine_entry`&#x4E2D;&#x88AB;&#x79FB;&#x52A8;&#x5230;RDI&#x4E2D;&#x6210;&#x4E3A;&#x53C2;&#x6570;&#x3002;
+      - &#x5176;&#x4ED6;&#x72B6;&#x6001;&#xFF1A;`finished = false`,`ready = true`.
+</li>
+</ul>
+<h3 class="mume-header" id="task-2">Task 2</h3>
+
+<ul>
+<li><code>sleep</code>&#x51FD;&#x6570;&#x7684;&#x5B9E;&#x73B0;
+<ul>
+<li><code>sleep</code>&#x51FD;&#x6570;&#x63A5;&#x53D7;&#x4E00;&#x4E2A;&#x53C2;&#x6570;ms&#xFF0C;&#x4EE3;&#x8868;&#x8981;&#x4F11;&#x7720;&#x7684;&#x65F6;&#x95F4;&#x3002;&#x5728;&#x5904;&#x7406;&#x534F;&#x7A0B;&#x60C5;&#x51B5;&#x7684;&#x65F6;&#x5019;&#xFF0C;&#x9996;&#x5148;&#x6211;&#x4EEC;&#x4ECE;&#x534F;&#x7A0B;&#x6C60;&#x4E2D;&#x83B7;&#x53D6;&#x5F53;&#x524D;&#x7684;&#x534F;&#x7A0B;&#xFF0C;&#x628A;ready&#x7F6E;&#x4E3A;false&#x5E76;&#x8BB0;&#x5F55;&#x5F00;&#x59CB;&#x65F6;&#x95F4;&#x3002;&#x7136;&#x540E;&#x6211;&#x4EEC;&#x901A;&#x8FC7;&#x4E0B;&#x5217;C++ Lambda&#x8868;&#x8FBE;&#x5F0F;&#x6765;&#x5904;&#x7406;&#x534F;&#x7A0B;&#x7684;&#x5207;&#x6362;&#xFF1A;</li>
+</ul>
+<pre data-role="codeBlock" data-info="cpp" class="language-cpp">g_current_context<span class="token operator">-&gt;</span>ready_func <span class="token operator">=</span> <span class="token punctuation">[</span>start<span class="token punctuation">,</span> ms<span class="token punctuation">]</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+  <span class="token keyword keyword-auto">auto</span> now <span class="token operator">=</span> <span class="token function">get_time</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+  <span class="token keyword keyword-return">return</span> std<span class="token double-colon punctuation">::</span>chrono<span class="token double-colon punctuation">::</span><span class="token generic-function"><span class="token function">duration_cast</span><span class="token generic class-name"><span class="token operator">&lt;</span>std<span class="token double-colon punctuation">::</span>
+  chrono<span class="token double-colon punctuation">::</span>milliseconds<span class="token operator">&gt;</span></span></span><span class="token punctuation">(</span>now <span class="token operator">-</span> start<span class="token punctuation">)</span>
+      <span class="token punctuation">.</span><span class="token function">count</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token operator">&gt;=</span> ms<span class="token punctuation">;</span>
+<span class="token punctuation">}</span><span class="token punctuation">;</span>
+</pre>&#x5728;&#x7ECF;&#x8FC7;&#x65F6;&#x95F4;&#x5927;&#x4E8E;&#x8BBE;&#x5B9A;&#x65F6;&#x95F4;&#x65F6;&#xFF0C;<code>ready_func</code>&#x8FD4;&#x56DE;true&#xFF0C;&#x5728;&#x8C03;&#x5EA6;&#x5668;&#x4E2D;&#xFF0C;&#x6211;&#x4EEC;&#x8BBE;&#x7F6E;&#x4EE5;&#x4E0B;&#x5224;&#x65AD;&#xFF1A;<pre data-role="codeBlock" data-info="cpp" class="language-cpp"><span class="token comment">// &#x68C0;&#x67E5; ready_func</span>
+<span class="token keyword keyword-if">if</span><span class="token punctuation">(</span>p<span class="token operator">-&gt;</span>ready_func <span class="token operator">&amp;&amp;</span> p<span class="token operator">-&gt;</span><span class="token function">ready_func</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">{</span>
+    p<span class="token operator">-&gt;</span>ready <span class="token operator">=</span> <span class="token boolean">true</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span> <span class="token keyword keyword-else">else</span> <span class="token punctuation">{</span>
+    <span class="token keyword keyword-continue">continue</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</pre>&#x6765;&#x5224;&#x65AD;&#x662F;&#x5426;&#x8FBE;&#x5230;&#x5524;&#x9192;&#x534F;&#x7A0B;&#x7684;&#x6761;&#x4EF6;&#x3002;&#x82E5;&#x662F;&#xFF0C;&#x5219;&#x7F6E;<code>ready</code>&#x4E3A;true&#xFF0C;&#x5426;&#x5219;&#x7EE7;&#x7EED;&#x6267;&#x884C;&#x5176;&#x4ED6;&#x534F;&#x7A0B;&#x3002;<br>
+&#x6700;&#x540E;&#xFF0C;&#x6211;&#x4EEC;&#x8C03;&#x7528;<code>yield</code>&#x51FD;&#x6570;&#x6765;&#x6302;&#x8D77;&#x534F;&#x7A0B;&#x5E76;&#x5207;&#x6362;&#x5230;&#x8C03;&#x5EA6;&#x5668;&#x4E0A;&#x4E0B;&#x6587;&#x3002;</li>
+<li>&#x6DFB;&#x52A0;&#x7684;&#x4EE3;&#x7801;</li>
+</ul>
+<pre data-role="codeBlock" data-info="cpp" class="language-cpp"> <span class="token comment">// &#x4ECE; g_pool &#x4E2D;&#x83B7;&#x53D6;&#x5F53;&#x524D;&#x534F;&#x7A0B;&#x72B6;&#x6001;</span>
+    <span class="token keyword keyword-auto">auto</span> g_current_context <span class="token operator">=</span> g_pool<span class="token operator">-&gt;</span>coroutines<span class="token punctuation">[</span>g_pool<span class="token operator">-&gt;</span>context_id<span class="token punctuation">]</span><span class="token punctuation">;</span>
+    g_current_context<span class="token operator">-&gt;</span>ready <span class="token operator">=</span> <span class="token boolean">false</span><span class="token punctuation">;</span>
+    <span class="token comment">// &#x83B7;&#x53D6;&#x5F53;&#x524D;&#x65F6;&#x95F4;&#xFF0C;&#x66F4;&#x65B0; ready_func</span>
+    <span class="token comment">// ready_func&#xFF1A;&#x68C0;&#x67E5;&#x5F53;&#x524D;&#x65F6;&#x95F4;&#xFF0C;&#x5982;&#x679C;&#x5DF2;&#x7ECF;&#x8D85;&#x65F6;&#xFF0C;&#x5219;&#x8FD4;&#x56DE; true</span>
+    <span class="token keyword keyword-auto">auto</span> start <span class="token operator">=</span> <span class="token function">get_time</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+    g_current_context<span class="token operator">-&gt;</span>ready_func <span class="token operator">=</span> <span class="token punctuation">[</span>start<span class="token punctuation">,</span> ms<span class="token punctuation">]</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+      <span class="token keyword keyword-auto">auto</span> now <span class="token operator">=</span> <span class="token function">get_time</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+      <span class="token keyword keyword-return">return</span> std<span class="token double-colon punctuation">::</span>chrono<span class="token double-colon punctuation">::</span><span class="token generic-function"><span class="token function">duration_cast</span><span class="token generic class-name"><span class="token operator">&lt;</span>std<span class="token double-colon punctuation">::</span>chrono<span class="token double-colon punctuation">::</span>milliseconds<span class="token operator">&gt;</span></span></span><span class="token punctuation">(</span>now <span class="token operator">-</span> start<span class="token punctuation">)</span>
+          <span class="token punctuation">.</span><span class="token function">count</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token operator">&gt;=</span> ms<span class="token punctuation">;</span>
+    <span class="token punctuation">}</span><span class="token punctuation">;</span><span class="token comment">//lambda&#x8868;&#x8FBE;&#x5F0F;&#xFF0C;&#x6355;&#x83B7;start&#x548C;ms&#xFF0C;&#x8FD4;&#x56DE;&#x5F53;&#x524D;&#x65F6;&#x95F4;&#x4E0E;start&#x65F6;&#x95F4;&#x5DEE;&#x662F;&#x5426;&#x5927;&#x4E8E;ms</span>
+
+    <span class="token comment">// &#x8C03;&#x7528; coroutine_switch &#x5207;&#x6362;&#x5230; coroutine_pool &#x4E0A;&#x4E0B;&#x6587;</span>
+    <span class="token function">yield</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+</pre><ul>
+<li>&#x989D;&#x5916;&#x8981;&#x6C42;
+<ul>
+<li>&#x7ED8;&#x5236;sleep_sort&#x4E2D;&#x4E0D;&#x540C;&#x534F;&#x7A0B;&#x7684;&#x8FD0;&#x884C;&#x60C5;&#x51B5;&#x3002;<br>
+&#x6211;&#x4EEC;&#x4EE5;sleep_sort&#x7684;&#x6837;&#x4F8B;&#x8F93;&#x5165;&#x4E3A;&#x4F8B;&#x5B50;&#x7ED8;&#x5236;&#x534F;&#x7A0B;&#x8FD0;&#x884C;&#x60C5;&#x51B5;&#x3002;<br>
+<img src="Graph3.jpg" alt="Image 4" style="width: 40%; margin: 20px;"><br>
+&#x5176;&#x4E2D; &#xFF0C;&#x7EA2;&#x8272;&#x659C;&#x7EBF;&#x7684;&#x90E8;&#x5206;&#x8868;&#x793A;&#x534F;&#x7A0B;<code>sleep</code>&#x88AB;&#x6302;&#x8D77;&#xFF0C;&#x84DD;&#x8272;&#x5219;&#x8868;&#x793A;<code>printf</code>&#x64CD;&#x4F5C;&#xFF0C;&#x53F3;&#x4FA7;&#x8868;&#x793A;&#x8F93;&#x51FA;&#x6D41;&#x3002;<br>
+<strong>&#x53E6;&#x5916;&#xFF0C;&#x5B9E;&#x9645;&#x8FD0;&#x884C;&#x65F6;&#x6BCF;&#x4E2A;&#x534F;&#x7A0B;&#x88AB;&#x88AB;&#x6302;&#x8D77;&#x7684;&#x65F6;&#x95F4;&#x5E76;&#x4E0D;&#x76F8;&#x540C;&#xFF0C;&#x800C;&#x6709;&#x5FAE;&#x5999; (<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>&#x3BC;</mi></mrow><annotation encoding="application/x-tex">\mu</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">&#x3BC;</span></span></span></span>s)&#x7EA7;&#x7684;&#x8BEF;&#x5DEE;&#xFF0C;&#x4E0D;&#x8FC7;&#x5728;&#x6B64;&#x53EF;&#x4EE5;&#x5FFD;&#x7565;</strong>&#x3002;</li>
+<li>&#x4F18;&#x5316;&#x534F;&#x7A0B;&#x5E93;&#x7684;&#x5B9E;&#x73B0;&#xFF1A;
+<ul>
+<li>&#x8BBE;&#x8BA1;&#x4E00;&#x4E2A;&#x4F18;&#x5148;&#x7EA7;&#x961F;&#x5217;&#xFF1A;<code>timer_queue</code>,&#x91CC;&#x9762;&#x5B58;&#x50A8;&#x4E8C;&#x5143;&#x7EC4;{&#x5524;&#x9192;&#x65F6;&#x95F4;&#x70B9;<code>WakeTime</code>,&#x534F;&#x7A0B;&#x6307;&#x9488; <code>*context</code>.}&#x603B;&#x662F;&#x5C06;<code>WakeTime</code>&#x6700;&#x5C0F;&#x7684;&#x4E8C;&#x5143;&#x7EC4;&#x653E;&#x5728;&#x961F;&#x9996;&#x3002;</li>
+<li>sleep&#x51FD;&#x6570;&#x4E0D;&#x518D;&#x7EF4;&#x62A4;ready_func,&#x800C;&#x662F;&#x901A;&#x8FC7;<code>ms - now</code>&#x6765;&#x83B7;&#x5F97;<code>WakeTime</code>&#xFF0C;&#x5C06;&#x5176;&#x6CE8;&#x518C;&#x5230;&#x961F;&#x5217;<code>timer_queue</code>&#x4E2D;&#xFF0C;&#x7136;&#x540E;&#x8C03;&#x7528;<code>yield</code>&#x51FD;&#x6570;&#x6302;&#x8D77;&#x534F;&#x7A0B;&#x3002;</li>
+<li>&#x5728;&#x8C03;&#x5EA6;&#x5668;&#x4E2D;&#xFF0C;&#x6211;&#x4EEC;&#x53EA;&#x9700;&#x8981;&#x68C0;&#x67E5;&#x961F;&#x9996;&#x7684;<code>WakeTime</code>&#x662F;&#x5426;&#x5C0F;&#x4E8E;&#x5F53;&#x524D;&#x65F6;&#x95F4;&#xFF0C;&#x82E5;&#x662F;&#xFF0C;&#x5219;&#x5C06;&#x961F;&#x9996;&#x7684;&#x534F;&#x7A0B;&#x5524;&#x9192;&#xFF0C;&#x5E76;&#x4E14;&#x4ECE;&#x961F;&#x5217;&#x4E2D;&#x5F39;&#x51FA;&#x3002;</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<h3 class="mume-header" id="task-3">Task 3</h3>
+
+<ul>
+<li>
+<p><code>lookup_coroutine</code>&#x51FD;&#x6570;&#x7684;&#x5B9E;&#x73B0;:&#x5728;&#x5B9E;&#x73B0;&#x4E4B;&#x524D;&#xFF0C;&#x6211;&#x4EEC;&#x9700;&#x8981;&#x77E5;&#x9053;&#x63D0;&#x5230;&#x7684;<code>__builtin_prefetch</code>&#x662F;&#x4EC0;&#x4E48;&#xFF1A;</p>
+<ul>
+<li><code>__builtin_prefetch</code>&#x662F;GCC&#x63D0;&#x4F9B;&#x7684;&#x4E00;&#x4E2A;&#x5185;&#x5EFA;&#x51FD;&#x6570;&#xFF0C;&#x7528;&#x4E8E;&#x9884;&#x53D6;&#x5185;&#x5B58;&#x6570;&#x636E;&#x3002;&#x5B83;&#x53EF;&#x4EE5;&#x63D0;&#x9AD8;&#x7A0B;&#x5E8F;&#x7684;&#x6027;&#x80FD;&#xFF0C;&#x56E0;&#x4E3A;&#x5B83;&#x53EF;&#x4EE5;&#x5728;&#x7A0B;&#x5E8F;&#x9700;&#x8981;&#x4F7F;&#x7528;&#x6570;&#x636E;&#x4E4B;&#x524D;&#xFF0C;&#x5C06;&#x6570;&#x636E;&#x52A0;&#x8F7D;&#x5230;&#x7F13;&#x5B58;&#x4E2D;&#xFF0C;&#x4ECE;&#x800C;&#x51CF;&#x5C11;&#x5185;&#x5B58;&#x8BBF;&#x95EE;&#x7684;&#x5EF6;&#x8FDF;&#x3002;<br>
+&#x4F7F;&#x7528;&#x65B9;&#x5F0F;&#x4E3E;&#x4F8B;&#xFF1A;</li>
+</ul>
+<pre data-role="codeBlock" data-info="cpp" class="language-cpp"><span class="token keyword keyword-void">void</span> <span class="token function">__builtin_prefetch</span><span class="token punctuation">(</span><span class="token keyword keyword-const">const</span> <span class="token keyword keyword-void">void</span> <span class="token operator">*</span>addr<span class="token punctuation">,</span> <span class="token keyword keyword-int">int</span> rw<span class="token punctuation">,</span> <span class="token keyword keyword-int">int</span> locality<span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token comment">//addr:&#x6570;&#x636E;&#x7684;&#x5185;&#x5B58;&#x5730;&#x5740;</span>
+<span class="token comment">//rw:&#x9884;&#x53D6;&#x6570;&#x636E;&#x7684;&#x8BFB;&#x5199;&#x6A21;&#x5F0F;&#xFF0C;0&#x8868;&#x793A;&#x53EA;&#x8BFB;&#xFF0C;1&#x8868;&#x793A;&#x53EA;&#x5199;&#xFF0C;</span>
+<span class="token comment">//locality:&#x9884;&#x53D6;&#x6570;&#x636E;&#x7684;&#x5C40;&#x90E8;&#x6027;&#xFF0C;&#x6709;0-3&#x56DB;&#x4E2A;&#x7B49;&#x7EA7;&#xFF0C;</span>
+<span class="token comment">//&#x7B49;&#x7EA7;&#x8D8A;&#x9AD8;&#xFF0C;&#x9884;&#x53D6;&#x7684;&#x6570;&#x636E;&#x8D8A;&#x6709;&#x53EF;&#x80FD;&#x5728;&#x77ED;&#x671F;&#x5185;&#x88AB;&#x91CD;&#x590D;&#x4F7F;&#x7528;&#x3002;</span>
+</pre><p>&#x56E0;&#x6B64;&#x6211;&#x4EEC;&#x5728;<code>lookup_coroutine</code>&#x51FD;&#x6570;&#x4E2D;&#xFF0C;&#x6DFB;&#x52A0;&#x4EE5;&#x4E0B;&#x4EE3;&#x7801;&#xFF1A;</p>
+<pre data-role="codeBlock" data-info="cpp" class="language-cpp"><span class="token comment">//lookup_coroutine</span>
+<span class="token function">__builtin_prefetch</span><span class="token punctuation">(</span><span class="token operator">&amp;</span>table<span class="token punctuation">[</span>probe<span class="token punctuation">]</span><span class="token punctuation">,</span><span class="token number">0</span><span class="token punctuation">,</span><span class="token number">3</span><span class="token punctuation">)</span><span class="token punctuation">;</span><span class="token comment">//&#x9884;&#x53D6;&#x6570;&#x636E;</span>
+<span class="token function">yield</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span><span class="token comment">//&#x6302;&#x8D77;&#x534F;&#x7A0B;</span>
+</pre><p>&#x8FD9;&#x6837;&#x5C31;&#x80FD;&#x5B9E;&#x73B0;&#x5728;&#x534F;&#x7A0B;&#x5207;&#x6362;&#x65F6;&#xFF0C;&#x9884;&#x53D6;&#x6570;&#x636E;&#xFF0C;&#x4ECE;&#x800C;&#x63D0;&#x9AD8;&#x7A0B;&#x5E8F;&#x7684;&#x6027;&#x80FD;&#x3002;</p>
+</li>
+<li>
+<p>&#x6027;&#x80FD;&#x63D0;&#x9AD8;&#x6C47;&#x62A5;&#xFF1A;</p>
+<ul>
+<li>&#x5728;WSL&#x4E2D;&#xFF0C;&#x6267;&#x884C;make&#x547D;&#x4EE4;&#x540E;&#xFF0C;&#x6211;&#x4EEC;&#x5728;&#x547D;&#x4EE4;&#x884C;&#x505A;&#x4EE5;&#x4E0B;&#x8F93;&#x5165;&#xFF1A;</li>
+</ul>
+<pre data-role="codeBlock" data-info="bash" class="language-bash">./bin/binary_search -l <span class="token number">32</span> -m <span class="token number">10000000</span> -b <span class="token number">64</span>
+</pre><p>l:log2_bytes,&#x67E5;&#x627E;&#x8868;&#x5927;&#x5C0F;2&#x7684;&#x5BF9;&#x6570;&#x3002;<br>
+m:&#x67E5;&#x627E;&#x5FAA;&#x73AF;&#x6B21;&#x6570;<br>
+b:batch,&#x534F;&#x7A0B;&#x6279;&#x6B21;&#x5927;&#x5C0F;&#x3002;<br>
+&#x4E0D;&#x4F18;&#x5316;&#x7684;&#x7ED3;&#x679C;&#xFF1A;</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash">Size: <span class="token number">4294967296</span>
+Loops: <span class="token number">10000000</span>
+Batch size: <span class="token number">64</span>
+Initialization <span class="token keyword keyword-done">done</span>
+naive: <span class="token number">1176.74</span> ns per search, <span class="token number">36.77</span> ns per access
+coroutine batched: <span class="token number">2548.12</span> ns per search, <span class="token number">79.63</span> ns per access
+</pre><p>&#x4F18;&#x5316;&#x7684;&#x7ED3;&#x679C;&#xFF1A;</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash">Size: <span class="token number">4294967296</span>
+Loops: <span class="token number">10000000</span>
+Batch size: <span class="token number">64</span>
+Initialization <span class="token keyword keyword-done">done</span>
+naive: <span class="token number">1024.27</span> ns per search, <span class="token number">32.01</span> ns per access
+coroutine batched: <span class="token number">2840.42</span> ns per search, <span class="token number">88.76</span> ns per access
+</pre><p>&#x53EF;&#x4EE5;&#x770B;&#x5230;&#x8FD8;&#x662F;&#x6709;&#x8F83;&#x660E;&#x663E;&#x7684;&#x6027;&#x80FD;&#x63D0;&#x5347;&#x3002;</p>
+</li>
+</ul>
+<h2 class="mume-header" id="%E5%8F%82%E8%80%83%E7%BD%91%E7%AB%99%E6%88%96%E6%96%87%E7%8C%AE">&#x53C2;&#x8003;&#x7F51;&#x7AD9;&#x6216;&#x6587;&#x732E;&#xFF1A;</h2>
+
+<ul>
+<li><a href="https://gemini.google.com/app/e5d16399a50ce317?is_sa=1&amp;is_sa=1&amp;android-min-version=301356232&amp;ios-min-version=322.0&amp;campaign_id=bkws&amp;utm_source=sem&amp;utm_source=google&amp;utm_medium=paid-media&amp;utm_medium=cpc&amp;utm_campaign=bkws&amp;utm_campaign=2024enUS_gemfeb&amp;pt=9008&amp;mt=8&amp;ct=p-growth-sem-bkws&amp;gclsrc=aw.ds&amp;gad_source=1&amp;gad_campaignid=20108148196&amp;gbraid=0AAAAApk5BhmWu4WSBIy0hd17gnafqR2IX&amp;gclid=Cj0KCQiAxJXJBhD_ARIsAH_JGjgHzf6zUmI7zkTbTl2m7OuoAMQqTaUWlzCmr_z8xgCtNSyPwzb9bUEaAuy7EALw_wcB">https://gemini.google.com/app/e5d16399a50ce317?is_sa=1&amp;is_sa=1&amp;android-min-version=301356232&amp;ios-min-version=322.0&amp;campaign_id=bkws&amp;utm_source=sem&amp;utm_source=google&amp;utm_medium=paid-media&amp;utm_medium=cpc&amp;utm_campaign=bkws&amp;utm_campaign=2024enUS_gemfeb&amp;pt=9008&amp;mt=8&amp;ct=p-growth-sem-bkws&amp;gclsrc=aw.ds&amp;gad_source=1&amp;gad_campaignid=20108148196&amp;gbraid=0AAAAApk5BhmWu4WSBIy0hd17gnafqR2IX&amp;gclid=Cj0KCQiAxJXJBhD_ARIsAH_JGjgHzf6zUmI7zkTbTl2m7OuoAMQqTaUWlzCmr_z8xgCtNSyPwzb9bUEaAuy7EALw_wcB</a><br>
+&#x5B9E;&#x9645;&#x4E0A;&#x5C31;&#x662F;google gemini&#xFF0C;&#x5B83;&#x89E3;&#x51B3;&#x4E86;&#x6211;&#x5F88;&#x591A;&#x6982;&#x5FF5;&#x4E0A;&#x7684;&#x95EE;&#x9898;&#x3002;</li>
+<li><a href="https://zhuanlan.zhihu.com/p/143884880">https://zhuanlan.zhihu.com/p/143884880</a><br>
+&#x4ECB;&#x7ECD;lambda&#x8868;&#x8FBE;&#x5F0F;&#x548C;&#x51FD;&#x6570;&#x5BF9;&#x8C61;&#xFF0C;&#x4E86;&#x89E3;<code>ready_func</code>&#x51FD;&#x6570;&#x7684;&#x7528;&#x6CD5;&#x3002;</li>
+<li><a href="https://blog.csdn.net/qq_42604176/article/details/130031919">https://blog.csdn.net/qq_42604176/article/details/130031919</a><br>
+&#x4ECB;&#x7ECD;<code>__builtin_prefetch</code>&#x51FD;&#x6570;&#x7684;&#x7528;&#x6CD5;&#x3002;</li>
+</ul>
+
+      </div>
+      
+      
+    
+    
+    
+    
+    
+    
+    
+    
+  
+    </body></html>

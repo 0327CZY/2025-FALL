@@ -1,0 +1,1 @@
+g++-14 CMakeFiles/regex_lab_test.dir/tests/test.cpp.o -o regex_lab_test  lib_char/Linux-x86_64/DFA-minimization.a lib_char/Linux-x86_64/expression-parser.a lib_char/Linux-x86_64/ParseTree-to-eNFA.a lib_char/Linux-x86_64/subset-construction.a 

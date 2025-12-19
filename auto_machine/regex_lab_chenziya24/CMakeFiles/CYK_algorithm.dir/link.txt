@@ -1,0 +1,1 @@
+g++-14 CMakeFiles/CYK_algorithm.dir/tests/CYK_test.cpp.o -o CYK_algorithm 
